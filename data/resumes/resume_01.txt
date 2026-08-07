@@ -1,0 +1,5 @@
+John Doe
+Data Analyst with 3 years experience.
+Skills: Python, SQL, Excel, Power BI, Data Visualization, Statistics
+Experience: Analyzed sales data at XYZ Corp, built dashboards in Power BI.
+Education: B.Sc. Computer Science

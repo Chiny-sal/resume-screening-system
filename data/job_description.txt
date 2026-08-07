@@ -1,0 +1,3 @@
+We are hiring a Data Analyst.
+Required skills: Python, SQL, Excel, Data Visualization, Power BI, Statistics, Communication
+Responsibilities: Analyze business data, build dashboards, present insights to stakeholders.
